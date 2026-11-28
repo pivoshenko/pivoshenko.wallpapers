@@ -31,6 +31,7 @@ remove one, delete it the same way.
 
 ## Commands and Conventions
 
-`just --list` from the repository root lists the available recipes. `.no-tests` at the root is a
-deliberate sentinel: `just test` skips while it exists and fails loudly once it is removed.
+`just --list` from the repository root lists the available recipes. `audit` runs zizmor over the
+workflows; every other recipe is a no-op that only
+echoes, kept so the repository exposes the same `check` and `refresh` as the others.
 `CONTRIBUTING.md` holds the rest: contributing, workflows, branch naming, commits, and PRs.
