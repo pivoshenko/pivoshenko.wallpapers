@@ -4,7 +4,7 @@ default:
 audit: audit-workflows
 
 audit-workflows:
-    zizmor .github/workflows
+    zizmor .
 
 check: lint audit test
 
