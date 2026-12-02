@@ -21,7 +21,9 @@ from various sources, remain the property of their respective creators, and are
 included here for personal use. Known sources: the `concept` pieces are by
 Piotr Krynski (https://www.artstation.com/krynski); the `rog` pieces are Asus
 brand assets; `048_abstract.png`, `049_abstract.png` and `050_abstract.png` are by Basic Apple Guy
-(https://basicappleguy.com).
+(https://basicappleguy.com). `051_abstract.png`, `052_abstract.png` and `054_abstract.png` are generated
+procedurally with a script, after the greyscale hand-drawn look of inabakumori's music
+videos; they reuse no artwork or characters from those videos.
 
 If you own one of these images and would like it credited differently or
 removed, open an issue and I will take care of it.
