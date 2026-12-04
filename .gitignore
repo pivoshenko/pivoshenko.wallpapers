@@ -1,7 +1,3 @@
-# == OS ==
-.DS_Store
-Thumbs.db
-
 # == Editors ==
 .zed/
 .idea/
@@ -18,3 +14,7 @@ Thumbs.db
 # == Misc ==
 .cache/
 .tmp/
+
+# == OS ==
+.DS_Store
+Thumbs.db
