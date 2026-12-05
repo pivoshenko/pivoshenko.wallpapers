@@ -68,7 +68,7 @@ To add a wallpaper:
 3. Add the image to `wallpapers/`, following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename)
 4. Record where the image came from in the pull request, since the images are not covered by the MIT license
 
-The repository uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the recipes. `audit` scans the workflows with zizmor; the rest are no-ops kept so every repository exposes the same `check` and `refresh`.
+The repository uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the recipes. `audit` scans the git history for leaked secrets with betterleaks and the workflows with zizmor; the rest are no-ops kept so every repository exposes the same `check` and `refresh`.
 
 ### CI/CD
 
