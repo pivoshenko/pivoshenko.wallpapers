@@ -14,7 +14,7 @@
 
 Thank you for taking the time to contribute.
 
-These guidelines are intended to make contributions consistent and easy to review across repositories. They are guidance, not hard instructions, and maintainers may adapt them when needed.
+These guidelines keep contributions consistent and easy to review across repositories. Maintainers may adapt them when needed.
 
 ## Reporting Bugs
 
@@ -68,7 +68,7 @@ To add a wallpaper:
 3. Add the image to `wallpapers/`, following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename)
 4. Record where the image came from in the pull request, since the images are not covered by the MIT license
 
-The repository uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the recipes. `audit` scans the git history for leaked secrets with betterleaks and the workflows with zizmor; the rest are no-ops kept so every repository exposes the same `check` and `refresh`.
+The repository uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the recipes. `audit` scans the git history for leaked secrets with betterleaks and the workflows with zizmor. `check` and `refresh` both run `audit`, so every repository exposes the same entry points.
 
 ### CI/CD
 
@@ -92,7 +92,7 @@ docs/update-sync-flow-diagram
 refactor/mcps-schema-alignment
 ```
 
-A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect much easier.
+A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect easier.
 
 ### Commits
 
