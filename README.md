@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://wallpapers.pivoshenko.dev">
-    <img alt="pivoshenko.wallpapers - My wallpaper collection focused on minimalism and aesthetic consistency" src="https://raw.githubusercontent.com/pivoshenko/pivoshenko.wallpapers/main/assets/preview_social_dark.png" width="800" />
+    <img alt="pivoshenko.wallpapers - My wallpaper collection focused on minimalism and aesthetic consistency" src="https://raw.githubusercontent.com/pivoshenko/pivoshenko.wallpapers/main/assets/preview_social_dark.png" width="640" />
   </a>
 </p>
 
