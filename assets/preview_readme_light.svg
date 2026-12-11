@@ -1,0 +1,125 @@
+<!--
+Light-theme twin of preview_readme_dark.svg, the README banner for a light GitHub theme. Geometry is identical, only colors change, and the canvas stays transparent. Tile panels flip to light-on-light, the art inside darkens within each hue.
+  #e7e5e4 -> #292524 (wordmark), #ffffff (pixelart snow)
+  #78716c -> #615b56
+  #49a4bf -> #1f6f87
+  #d4b070 -> #8a6a1e
+  #0d0d0d -> #f6f8fa
+  #2a2a2a -> #d0d7de
+  #d6d3d1 -> #78716c (stars), #eef1f4 (pixelart snow)
+  #aa89c2 -> #7d54bd
+  #e2cfc6 -> #a0786a
+  #dc99a4 -> #b4566a
+  #d99a6a -> #a8622c
+  #57534e -> #8f8883
+  #212121 -> #e3e7eb
+  #8da1c7 -> #4f6a9e
+  #58aea8 -> #2c7a75
+  #8aaf86 -> #4d7a48
+  #d4a9ca -> #a0628f
+  #e6aea0 -> #b86a55
+  #df7c7b -> #b9403f
+  #babcd8 -> #6a6ea8
+  #7fb7bd -> #3d8189
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+  <defs>
+    <clipPath id="t0"><rect x="60" y="220" width="272" height="280.8" rx="10"/></clipPath>
+    <clipPath id="t1"><rect x="356" y="220" width="272" height="280.8" rx="10"/></clipPath>
+    <clipPath id="t2"><rect x="652" y="220" width="272" height="280.8" rx="10"/></clipPath>
+    <clipPath id="t3"><rect x="948" y="220" width="272" height="280.8" rx="10"/></clipPath>
+  </defs>
+  <text x="58" y="160" font-size="88" font-weight="700" fill="#292524" xml:space="preserve"><tspan fill="#615b56">pivoshenko</tspan><tspan fill="#1f6f87">.</tspan>wallpapers</text>
+  <rect x="60" y="220" width="272" height="280.8" rx="10" fill="#f6f8fa"/>
+  <g clip-path="url(#t0)" font-size="12" xml:space="preserve">
+    <text x="59.2" y="232">                <tspan fill="#78716c">·</tspan>        <tspan fill="#78716c">·</tspan>    <tspan fill="#78716c">·</tspan>       </text>
+    <text x="59.2" y="247.6">  <tspan fill="#78716c">·</tspan>                     <tspan fill="#78716c">·</tspan>             </text>
+    <text x="59.2" y="263.2">                     <tspan fill="#78716c">·</tspan>       <tspan fill="#78716c">···</tspan> <tspan fill="#78716c">·</tspan>    </text>
+    <text x="59.2" y="278.8">     <tspan fill="#78716c">·</tspan>              <tspan fill="#7d54bd">██▓▓▓▓▓▒</tspan> <tspan fill="#78716c">·</tspan>        </text>
+    <text x="59.2" y="294.4">    <tspan fill="#78716c">·</tspan>      <tspan fill="#78716c">··</tspan>   <tspan fill="#78716c">·</tspan><tspan fill="#7d54bd">███▓▓▓▓▓▒▒▒▒▒</tspan>     <tspan fill="#78716c">·</tspan>  </text>
+    <text x="59.2" y="310">    <tspan fill="#78716c">·</tspan>           <tspan fill="#7d54bd">██▓▓▓▓▓▓▒▒▒▒▒░░</tspan><tspan fill="#a0786a">▓▓▓▓▓▓▓</tspan></text>
+    <text x="59.2" y="325.6">         <tspan fill="#78716c">·</tspan>  <tspan fill="#a0786a">▓▓▓</tspan> <tspan fill="#7d54bd">█▓▓▓▓▓▒▒▒▒▒░░░░</tspan> <tspan fill="#a0786a">▓▓▓</tspan>   </text>
+    <text x="59.2" y="341.2"><tspan fill="#78716c">·</tspan>      <tspan fill="#78716c">·</tspan>  <tspan fill="#a0786a">▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#7d54bd">▒▒░░░░░</tspan><tspan fill="#b4566a">░░░</tspan><tspan fill="#78716c">·</tspan>   </text>
+    <text x="59.2" y="356.8">     <tspan fill="#b4566a">░░░░░░░░░░░░</tspan><tspan fill="#7d54bd">▓▓▒▒▒▒▒░░░░░</tspan> <tspan fill="#b4566a">▒▒▒░░░░░</tspan></text>
+    <text x="59.2" y="372.4"><tspan fill="#b4566a">░░░░░░▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#7d54bd">▒▒░░░░░</tspan><tspan fill="#b4566a">▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="59.2" y="388"><tspan fill="#b4566a">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#a8622c">▒▒▓▓▓▒▒▒</tspan><tspan fill="#b4566a">▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="59.2" y="403.6"><tspan fill="#b4566a">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#a8622c">▒▒▓▓▓▓▓▓▓▓▓▓▒▒▒▒</tspan><tspan fill="#b4566a">▒▒</tspan><tspan fill="#a8622c">▒</tspan></text>
+    <text x="59.2" y="419.2"><tspan fill="#a8622c">▒</tspan><tspan fill="#b4566a">▒▒▒▒</tspan><tspan fill="#a8622c">▒▒▒▒▓▓▓▓▒▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="59.2" y="434.8"><tspan fill="#a8622c">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#8f8883">████████</tspan><tspan fill="#a8622c">▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="59.2" y="450.4"><tspan fill="#a8622c">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#8f8883">████</tspan><tspan fill="#e3e7eb">██████</tspan><tspan fill="#8f8883">█████</tspan><tspan fill="#a8622c">▓▓▓</tspan><tspan fill="#8f8883">█</tspan></text>
+    <text x="59.2" y="466"><tspan fill="#8f8883">█</tspan><tspan fill="#a8622c">▓▓▓▓</tspan><tspan fill="#8f8883">███████████████</tspan><tspan fill="#e3e7eb">████████████</tspan><tspan fill="#8f8883">██████</tspan></text>
+    <text x="59.2" y="481.6"><tspan fill="#8f8883">███████</tspan><tspan fill="#e3e7eb">███████████████████████████████</tspan></text>
+    <text x="59.2" y="497.2"><tspan fill="#e3e7eb">██████████████████████████████████████</tspan></text>
+  </g>
+  <rect x="60" y="220" width="272" height="280.8" rx="10" fill="none" stroke="#d0d7de" stroke-width="2"/>
+  <text x="196.0" y="546.8" font-size="28" text-anchor="middle" fill="#615b56" xml:space="preserve">039_<tspan fill="#8a6a1e">concept</tspan>.jpg</text>
+  <rect x="356" y="220" width="272" height="280.8" rx="10" fill="#f6f8fa"/>
+  <g clip-path="url(#t1)" font-size="12" xml:space="preserve">
+    <text x="355.2" y="232"><tspan fill="#4f6a9e">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="355.2" y="247.6"><tspan fill="#4f6a9e">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="355.2" y="263.2"><tspan fill="#4f6a9e">░░░░</tspan><tspan fill="#8a6a1e">░░░░███░░░</tspan><tspan fill="#4f6a9e">░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="355.2" y="278.8"><tspan fill="#4f6a9e">░░░</tspan><tspan fill="#8a6a1e">░░████████░░</tspan><tspan fill="#4f6a9e">░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="355.2" y="294.4"><tspan fill="#4f6a9e">░░░</tspan><tspan fill="#8a6a1e">░░████████░░</tspan><tspan fill="#4f6a9e">░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="355.2" y="310"><tspan fill="#4f6a9e">▒▒▒▒</tspan><tspan fill="#8a6a1e">░░██████░░░</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="355.2" y="325.6"><tspan fill="#4f6a9e">▒▒▒▒▒</tspan><tspan fill="#8a6a1e">░░░░░░░░</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="355.2" y="341.2"><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="355.2" y="356.8"><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="355.2" y="372.4"><tspan fill="#4f6a9e">▒▒▒▒▒</tspan><tspan fill="#eef1f4">██</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#eef1f4">███</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="355.2" y="388"><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#2c7a75">▓</tspan><tspan fill="#eef1f4">██</tspan><tspan fill="#2c7a75">▓▓</tspan><tspan fill="#eef1f4">██</tspan><tspan fill="#2c7a75">▓</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#eef1f4">██</tspan><tspan fill="#2c7a75">▓▓▓</tspan><tspan fill="#eef1f4">█</tspan><tspan fill="#2c7a75">▓</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#eef1f4">█</tspan></text>
+    <text x="355.2" y="403.6"><tspan fill="#2c7a75">▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒</tspan><tspan fill="#2c7a75">▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#4f6a9e">▒▒▒▒▒▒</tspan><tspan fill="#2c7a75">▓▓▓</tspan></text>
+    <text x="355.2" y="419.2"><tspan fill="#ffffff">██</tspan><tspan fill="#2c7a75">▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#4f6a9e">▒</tspan><tspan fill="#2c7a75">▓▓▓▓</tspan><tspan fill="#ffffff">███████</tspan><tspan fill="#2c7a75">▓▓▓▓▓</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#2c7a75">▓▓▓▓▓</tspan></text>
+    <text x="355.2" y="434.8"><tspan fill="#4d7a48">██</tspan><tspan fill="#ffffff">█</tspan><tspan fill="#4d7a48">███</tspan><tspan fill="#2c7a75">▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#4d7a48">███</tspan><tspan fill="#ffffff">█</tspan><tspan fill="#4d7a48">███████</tspan><tspan fill="#ffffff">█</tspan><tspan fill="#4d7a48">███</tspan><tspan fill="#2c7a75">▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="355.2" y="450.4"><tspan fill="#4d7a48">██████████</tspan><tspan fill="#2c7a75">▓</tspan><tspan fill="#4d7a48">███████████████████████</tspan><tspan fill="#2c7a75">▓</tspan><tspan fill="#4d7a48">███</tspan></text>
+    <text x="355.2" y="466"><tspan fill="#4d7a48">██████████████████████████████████████</tspan></text>
+    <text x="355.2" y="481.6"><tspan fill="#d0d7de">██████████████████████████████████████</tspan></text>
+    <text x="355.2" y="497.2"><tspan fill="#d0d7de">██████████████████████████████████████</tspan></text>
+  </g>
+  <rect x="356" y="220" width="272" height="280.8" rx="10" fill="none" stroke="#d0d7de" stroke-width="2"/>
+  <text x="492.0" y="546.8" font-size="28" text-anchor="middle" fill="#615b56" xml:space="preserve">003_<tspan fill="#8a6a1e">pixelart</tspan>.png</text>
+  <rect x="652" y="220" width="272" height="280.8" rx="10" fill="#f6f8fa"/>
+  <g clip-path="url(#t2)" font-size="12" xml:space="preserve">
+    <text x="651.2" y="232"><tspan fill="#7d54bd">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="651.2" y="247.6"><tspan fill="#7d54bd">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="651.2" y="263.2"><tspan fill="#7d54bd">░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</tspan></text>
+    <text x="651.2" y="278.8"><tspan fill="#a0628f">▓</tspan><tspan fill="#7d54bd">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="651.2" y="294.4"><tspan fill="#7d54bd">▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#a0628f">▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#7d54bd">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="651.2" y="310"><tspan fill="#7d54bd">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#b86a55">▓▓▓</tspan></text>
+    <text x="651.2" y="325.6"><tspan fill="#b9403f">▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan><tspan fill="#b86a55">▓▓</tspan></text>
+    <text x="651.2" y="341.2"><tspan fill="#b9403f">▒</tspan><tspan fill="#b86a55">▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#b9403f">▒▒</tspan><tspan fill="#8a6a1e">██████████</tspan><tspan fill="#b9403f">▒▒▒▒▒▒▒▒▒▒▒▒▒▒</tspan></text>
+    <text x="651.2" y="356.8"><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#8a6a1e">██████████████</tspan><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="651.2" y="372.4"><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#a8622c">██████████████</tspan><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="651.2" y="388"><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓</tspan><tspan fill="#a8622c">████████████████</tspan><tspan fill="#b9403f">▓▓▓▓▓▓▓▓▓▓▓</tspan></text>
+    <text x="651.2" y="403.6"><tspan fill="#1f6f87">▒▒▓▓▒▒▒▓▓▒▒▒▓▓▒▒▒</tspan><tspan fill="#8a6a1e">▀▀</tspan><tspan fill="#1f6f87">▒▒▒▓▒▒▒▒▓▒▒▒▓▓▒▒▒▓▓</tspan></text>
+    <text x="651.2" y="419.2"><tspan fill="#1f6f87">▒▓▒▒▒▒▓▒▒▒▒▓▒▒▒▓</tspan><tspan fill="#8a6a1e">▀▀</tspan><tspan fill="#1f6f87">▒▒</tspan><tspan fill="#8a6a1e">▀▀</tspan><tspan fill="#1f6f87">▒▒▒▓▓▒▒▒▓▒▒▒▒▓▒▒</tspan></text>
+    <text x="651.2" y="434.8"><tspan fill="#1f6f87">▓▒▒▒▓▓▒▒▒▓▓▒▒▒</tspan><tspan fill="#8a6a1e">▀▀</tspan><tspan fill="#1f6f87">▒▒</tspan><tspan fill="#8a6a1e">▀▀▀</tspan><tspan fill="#1f6f87">▒▒</tspan><tspan fill="#8a6a1e">▀</tspan><tspan fill="#1f6f87">▓▒▒▒▓▓▒▒▒▓▓▒▒▒</tspan></text>
+    <text x="651.2" y="450.4"><tspan fill="#4f6a9e">▒▒▓▓▒▒▒▓▓▒▒▒▓</tspan><tspan fill="#a8622c">▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒▒▓▒▒▒▓▓▒▒▒▓▓</tspan></text>
+    <text x="651.2" y="466"><tspan fill="#4f6a9e">▒▓▒▒▒▒▓▒▒▒▒▓</tspan><tspan fill="#a8622c">▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀</tspan><tspan fill="#4f6a9e">▓▒▒▒▓▒▒▒▒▓▒▒</tspan></text>
+    <text x="651.2" y="481.6"><tspan fill="#4f6a9e">▓▒▒▒▓▓▒▒▒▓▓▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒▓▓▒▒▒▓▓▒▒▒</tspan></text>
+    <text x="651.2" y="497.2"><tspan fill="#4f6a9e">▒▒▓▓▒▒▒▓▓▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀▀</tspan><tspan fill="#4f6a9e">▒▒</tspan><tspan fill="#a8622c">▀▀</tspan><tspan fill="#4f6a9e">▒▒▒▓▓▒▒▒▓▓</tspan></text>
+  </g>
+  <rect x="652" y="220" width="272" height="280.8" rx="10" fill="none" stroke="#d0d7de" stroke-width="2"/>
+  <text x="788.0" y="546.8" font-size="28" text-anchor="middle" fill="#615b56" xml:space="preserve">001_<tspan fill="#8a6a1e">anime</tspan>.png</text>
+  <rect x="948" y="220" width="272" height="280.8" rx="10" fill="#f6f8fa"/>
+  <g clip-path="url(#t3)" font-size="12" xml:space="preserve">
+    <text x="947.2" y="232"><tspan fill="#6a6ea8">▒▒▒▒▒▒▒▒▒▒███████████████</tspan><tspan fill="#a0628f">▒▒███████████</tspan></text>
+    <text x="947.2" y="247.6"><tspan fill="#1f6f87">███████████</tspan><tspan fill="#6a6ea8">▒▒▒▒▒▒██████████</tspan><tspan fill="#a0628f">▒▒█████████</tspan></text>
+    <text x="947.2" y="263.2"><tspan fill="#1f6f87">█████████████████</tspan><tspan fill="#6a6ea8">▒▒▒▒████████</tspan><tspan fill="#a0628f">▒▒███████</tspan></text>
+    <text x="947.2" y="278.8"><tspan fill="#1f6f87">██████████████████████</tspan><tspan fill="#6a6ea8">▒▒████████</tspan><tspan fill="#a0628f">▒▒████</tspan></text>
+    <text x="947.2" y="294.4"><tspan fill="#1f6f87">█▒▒▒▒▒▒▒████████████████</tspan><tspan fill="#6a6ea8">▒▒█████████</tspan><tspan fill="#a0628f">▒▒▒</tspan></text>
+    <text x="947.2" y="310"><tspan fill="#2c7a75">█████████</tspan><tspan fill="#1f6f87">▒▒▒▒▒▒████████████</tspan><tspan fill="#6a6ea8">▒██████████</tspan></text>
+    <text x="947.2" y="325.6"><tspan fill="#2c7a75">████████████████</tspan><tspan fill="#1f6f87">▒▒▒▒█████████</tspan><tspan fill="#6a6ea8">▒▒███████</tspan></text>
+    <text x="947.2" y="341.2"><tspan fill="#2c7a75">█████████████████████</tspan><tspan fill="#1f6f87">▒▒████████</tspan><tspan fill="#6a6ea8">▒▒█████</tspan></text>
+    <text x="947.2" y="356.8"><tspan fill="#2c7a75">███▒▒▒██████████████████</tspan><tspan fill="#1f6f87">▒▒████████</tspan><tspan fill="#6a6ea8">▒▒▒▒</tspan></text>
+    <text x="947.2" y="372.4"><tspan fill="#2c7a75">▒▒</tspan><tspan fill="#4f6a9e">█████</tspan><tspan fill="#2c7a75">▒▒▒▒▒▒█████████████</tspan><tspan fill="#1f6f87">▒▒██████████</tspan></text>
+    <text x="947.2" y="388"><tspan fill="#4f6a9e">██████████████</tspan><tspan fill="#2c7a75">▒▒▒▒▒█████████</tspan><tspan fill="#1f6f87">▒▒████████</tspan></text>
+    <text x="947.2" y="403.6"><tspan fill="#4f6a9e">████████████████████</tspan><tspan fill="#2c7a75">▒▒████████</tspan><tspan fill="#1f6f87">▒▒██████</tspan></text>
+    <text x="947.2" y="419.2"><tspan fill="#4f6a9e">███████████████████████</tspan><tspan fill="#2c7a75">▒▒████████</tspan><tspan fill="#1f6f87">▒▒▒▒▒</tspan></text>
+    <text x="947.2" y="434.8"><tspan fill="#4f6a9e">▒▒▒▒▒▒▒▒▒▒▒██████████████</tspan><tspan fill="#2c7a75">▒▒███████████</tspan></text>
+    <text x="947.2" y="450.4"><tspan fill="#3d8189">████████████</tspan><tspan fill="#4f6a9e">▒▒▒▒▒███████████</tspan><tspan fill="#2c7a75">▒█████████</tspan></text>
+    <text x="947.2" y="466"><tspan fill="#3d8189">██████████████████</tspan><tspan fill="#4f6a9e">▒▒▒▒████████</tspan><tspan fill="#2c7a75">▒▒██████</tspan></text>
+    <text x="947.2" y="481.6"><tspan fill="#3d8189">██████████████████████</tspan><tspan fill="#4f6a9e">▒▒████████</tspan><tspan fill="#2c7a75">▒▒▒███</tspan></text>
+    <text x="947.2" y="497.2"><tspan fill="#3d8189">▒▒▒▒▒▒▒▒▒████████████████</tspan><tspan fill="#4f6a9e">▒▒███████████</tspan></text>
+  </g>
+  <rect x="948" y="220" width="272" height="280.8" rx="10" fill="none" stroke="#d0d7de" stroke-width="2"/>
+  <text x="1084.0" y="546.8" font-size="28" text-anchor="middle" fill="#615b56" xml:space="preserve">048_<tspan fill="#8a6a1e">abstract</tspan>.png</text>
+</svg>
