@@ -29,9 +29,6 @@ so renaming a file changes both its display name and its facets.
 To add a wallpaper, put the file in `wallpapers/` following that convention and push to `main`. To
 remove one, delete it the same way.
 
-## Commands and Conventions
+## Conventions
 
-`just --list` from the repository root lists the available recipes. `audit` runs betterleaks over the
-git history and zizmor over the workflows, and `check` and `refresh` run `audit`. There is nothing to
-install, format, lint, or test, so there are no recipes for those.
-`CONTRIBUTING.md` holds the rest: contributing, workflows, branch naming, commits, and PRs.
+`CONTRIBUTING.md` holds the [`just`](https://github.com/casey/just) recipes, contributing, branch naming, commits, and PRs.

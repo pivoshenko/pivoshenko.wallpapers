@@ -14,6 +14,8 @@
 
 ## Overview
 
+This repository is a read-only mirror of the maintainer's private monorepo, where every change lands before it syncs here.
+
 A curated collection of wallpapers, stored as image files in `wallpapers/`.
 
 Browse and download them at [wallpapers.pivoshenko.dev](https://wallpapers.pivoshenko.dev).
@@ -22,14 +24,6 @@ Browse and download them at [wallpapers.pivoshenko.dev](https://wallpapers.pivos
 
 The MIT license in this repository covers the source code only.
 
-The wallpapers in `wallpapers/` are not my work. They were collected
-from various sources, remain the property of their respective creators, and are
-included here for personal use. Known sources: the `concept` pieces are by
-Piotr Krynski (https://www.artstation.com/krynski); the `rog` pieces are Asus
-brand assets; `048_abstract.png`, `049_abstract.png` and `050_abstract.png` are by Basic Apple Guy
-(https://basicappleguy.com). `051_abstract.png`, `052_abstract.png` and `054_abstract.png` are generated
-procedurally with a script, after the greyscale hand-drawn look of inabakumori's music
-videos; they reuse no artwork or characters from those videos.
+The wallpapers in `wallpapers/` are not my work. They were collected from various sources, remain the property of their respective creators, and are included here for personal use. Known sources: the `concept` pieces are by Piotr Krynski (https://www.artstation.com/krynski); the `rog` pieces are Asus brand assets; `048_abstract.png`, `049_abstract.png` and `050_abstract.png` are by Basic Apple Guy (https://basicappleguy.com). `051_abstract.png`, `052_abstract.png` and `054_abstract.png` are generated procedurally with a script, after the greyscale hand-drawn look of inabakumori's music videos; they reuse no artwork or characters from those videos.
 
-If you own one of these images and would like it credited differently or
-removed, open an issue and I will take care of it.
+If you own one of these images and would like it credited differently or removed, open an issue and I will take care of it.

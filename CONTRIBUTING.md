@@ -7,14 +7,13 @@
     - [How to Submit an Enhancement](#how-to-submit-an-enhancement)
   - [Code Contributions](#code-contributions)
     - [Local Development](#local-development)
-    - [CI/CD](#cicd)
     - [Branches](#branches)
     - [Commits](#commits)
     - [Pull Requests](#pull-requests)
 
 Thank you for taking the time to contribute.
 
-These guidelines keep contributions consistent and easy to review across repositories. Maintainers may adapt them when needed.
+These guidelines are intended to make contributions consistent and easy to review across repositories. They are guidance, not hard instructions, and maintainers may adapt them when needed.
 
 ## Reporting Bugs
 
@@ -35,8 +34,7 @@ Open a bug report and provide the following:
 - Relevant environment details (for example OS, runtime, browser, framework versions)
 - Logs, stack traces, screenshots, or recordings when useful
 
-If the issue is intermittent, describe how often it happens and known triggers.
-If the issue appeared after a change, mention the last known working version or commit if available.
+If the issue is intermittent, describe how often it happens and known triggers. If the issue appeared after a change, mention the last known working version or commit if available.
 
 ## Suggesting Enhancements
 
@@ -59,40 +57,44 @@ Concrete examples, API sketches, UI mockups, or references are helpful when rele
 
 ### Local Development
 
-This repository holds only the wallpaper images in `wallpapers/`, plus docs and a deploy workflow. There is no app to build or run.
+This project needs [betterleaks](https://github.com/betterleaks/betterleaks), which `just check` uses to scan the git history for leaked secrets, the only check there is. The repository holds only the wallpaper images in `wallpapers/`, plus docs, so there is no app to build or run.
 
-To add a wallpaper:
+This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
+
+| Command | What it does |
+| --- | --- |
+| `just audit` | Runs `audit-leaks` |
+| `just audit-leaks` | Scans the git history for secrets with betterleaks |
+| `just check` | Runs `audit` |
+| `just refresh` | Runs `check` |
+
+To add a wallpaper, put the image in `wallpapers/` following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename), and record where the image came from in the pull request, since the images are not covered by the MIT license.
+
+This repository is a read-only mirror of the maintainer's private monorepo, where every change lands before it syncs here. CI runs there, and deploys wallpapers.pivoshenko.dev from release tags.
 
 1. Fork the repository and clone your fork locally
 2. Create a branch using the naming pattern described below
-3. Add the image to `wallpapers/`, following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename)
-4. Record where the image came from in the pull request, since the images are not covered by the MIT license
+3. Make your changes, then run `just check` before opening a pull request
 
-The repository uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the recipes. `audit` scans the git history for leaked secrets with betterleaks and the workflows with zizmor. `check` and `refresh` both run `audit`, so every repository exposes the same entry points.
+> [!IMPORTANT]
+> Behavioral code changes should include or update tests.
 
-### CI/CD
-
-Workflows live in `.github/workflows`:
-
-| Workflow | Trigger | What it does |
-| --- | --- | --- |
-| Deploy | Push to `main` touching `wallpapers/**`, `workflow_dispatch` | Rebuilds wallpapers.pivoshenko.dev |
+There are no GitHub Actions workflows, so `just check` locally is the whole gate.
 
 ### Branches
 
-Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits.
-The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
+Branch names follow the pattern `<type>/<short-description>` using the same type prefixes as commits. The description should be lowercase kebab-case, brief, and specific enough to identify the change at a glance.
 
 Examples:
 
 ```
-feat/github-token-refresh
-fix/private-repo-archive-auth
-docs/update-sync-flow-diagram
-refactor/mcps-schema-alignment
+feat/abstract-cityscapes
+fix/wallpaper-file-tags
+docs/image-sources
+refactor/wallpaper-numbering
 ```
 
-A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect easier.
+A branch covering multiple unrelated changes should be split. One concern per branch makes review and bisect much easier.
 
 ### Commits
 
@@ -109,7 +111,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 ```
 
 - **type** - one of the prefixes from the table below
-- **scope** - the module, command, or area being changed (e.g. `sync`, `mcps`, `github`, `landing`, `config`); omit when the change is truly cross-cutting
+- **scope** - the module, command, or area being changed (e.g. `wallpapers`, `readme`, `assets`, `just`, `meta`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
 - **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
 
@@ -124,7 +126,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 | `test`     | Adding, updating, or fixing tests without changing production code                                      |
 | `chore`    | Maintenance tasks that don't affect source code or tests (dependency bumps, config tweaks, .gitignore)  |
 | `ci`       | Changes to CI/CD configuration and scripts (GitHub Actions, workflows, pipelines)                       |
-| `build`    | Changes to the build system or external dependencies (Cargo.toml, build scripts, Makefile)              |
+| `build`    | Changes to the build system or external dependencies (manifests, build scripts, justfile)               |
 | `perf`     | A code change that improves performance without altering functionality                                  |
 | `style`    | Formatting-only changes (whitespace, semicolons, linting) with no logic changes                         |
 | `design`   | Changes to visual or UI design assets and layout                                                        |
@@ -133,10 +135,10 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 **Examples**
 
 ```
-feat(sync): support skills source sub-directory selection
-fix(github): url-encode git refs in API tarball endpoint
-refactor(mcps): align mcps[] schema with skills[]
-docs(config): document browser URL auto-rewriting for --config
+feat(wallpapers): add 051, 052 and 054 abstract greyscale cityscapes
+fix(wallpapers): retag 039 as concept
+docs(readme): record the source of 050_abstract
+build(just): add the standard recipe set with check, refresh and audit
 ```
 
 ### Pull Requests
