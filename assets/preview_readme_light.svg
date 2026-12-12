@@ -22,7 +22,7 @@ Light-theme twin of preview_readme_dark.svg, the README banner for a light GitHu
   #babcd8 -> #6a6ea8
   #7fb7bd -> #3d8189
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 1280 542" width="1280" height="542" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-37.5 50 1355 542" width="1280" height="512" font-family="'JetBrainsMono Nerd Font Mono','JetBrainsMono NFM',ui-monospace,Menlo,monospace">
   <defs>
     <clipPath id="t0"><rect x="60" y="220" width="272" height="280.8" rx="10"/></clipPath>
     <clipPath id="t1"><rect x="356" y="220" width="272" height="280.8" rx="10"/></clipPath>
