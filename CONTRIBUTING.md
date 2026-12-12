@@ -61,12 +61,12 @@ This project needs [betterleaks](https://github.com/betterleaks/betterleaks), wh
 
 This project uses [`just`](https://github.com/casey/just) as its task runner. Run `just --list` for the full set; these are the ones you need day to day:
 
-| Command | What it does |
-| --- | --- |
-| `just audit` | Runs `audit-leaks` |
+| Command            | What it does                                       |
+| ------------------ | -------------------------------------------------- |
+| `just audit`       | Runs `audit-leaks`                                 |
 | `just audit-leaks` | Scans the git history for secrets with betterleaks |
-| `just check` | Runs `audit` |
-| `just refresh` | Runs `check` |
+| `just check`       | Runs `audit`                                       |
+| `just refresh`     | Runs `check`                                       |
 
 To add a wallpaper, put the image in `wallpapers/` following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename), and record where the image came from in the pull request, since the images are not covered by the MIT license.
 
@@ -113,7 +113,7 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 - **type** - one of the prefixes from the table below
 - **scope** - the module, command, or area being changed (e.g. `wallpapers`, `readme`, `assets`, `just`, `meta`); omit when the change is truly cross-cutting
 - **subject** - imperative mood, lowercase, no trailing period, 72 characters or fewer
-- **body** - optional; use it to explain *why*, not *what*; wrap at 72 characters
+- **body** - optional; use it to explain _why_, not _what_; wrap at 72 characters
 
 **Type prefixes**
 
