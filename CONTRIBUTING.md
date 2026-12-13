@@ -70,7 +70,7 @@ This project uses [`just`](https://github.com/casey/just) as its task runner. Ru
 
 To add a wallpaper, put the image in `wallpapers/` following the existing `<name>_<tag>.<ext>` naming (a numeric prefix plus a tag, e.g. `039_concept.jpg`; the site derives the display name and tags from the filename), and record where the image came from in the pull request, since the images are not covered by the MIT license.
 
-This repository is a read-only mirror of the maintainer's private monorepo, where every change lands before it syncs here. CI runs there, and deploys wallpapers.pivoshenko.dev from release tags.
+This repository is a read-only mirror of the maintainer's private monorepository, where every change lands before it syncs here. CI runs there, and deploys wallpapers.pivoshenko.dev from release tags.
 
 1. Fork the repository and clone your fork locally
 2. Create a branch using the naming pattern described below

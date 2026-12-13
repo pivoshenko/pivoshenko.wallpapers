@@ -13,7 +13,7 @@
 
 ## Overview
 
-This repository is a read-only mirror of the maintainer's private monorepo, where every change lands before it syncs here.
+This repository is a read-only mirror of the maintainer's private monorepository, where every change lands before it syncs here.
 
 A curated collection of wallpapers, stored as image files in `wallpapers/`.
 
